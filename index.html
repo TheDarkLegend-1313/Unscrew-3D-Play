@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2264cb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Unscrew 3D</title>
+<link rel="icon" href="./icon.png">
+<link rel="apple-touch-icon" href="./icon.png">
+<link rel="preload" href="./Fredoka.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="viewport"><main id="game" aria-label="Unscrew 3D">
+  <div id="sky"></div><div id="shade"></div>
+  <canvas id="model" aria-label="3D puzzle. Drag to rotate and tap to remove a screw."></canvas>
+  <div id="ui"><div class="loading"><img alt="" src="./icon.png">Unscrew 3D<span>Loading puzzles…</span></div></div>
+  <div id="coach"></div><div id="effects"></div><div id="layer"></div>
+  <div id="toast" role="status"></div>
+</main></div>
+<script type="module" src="./app.js"></script>
+</body></html>
